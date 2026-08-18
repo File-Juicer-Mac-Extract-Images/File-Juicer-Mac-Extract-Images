@@ -4,11 +4,7 @@
 <img src="https://haxmac.cc/wp-content/uploads/2020/01/File-Juicer-Logo.jpg" alt="File Juicer Logo" width="256" height="256">  
 </div>  
 
-<div align="center">  
-<a href="https://agapattiede.github.io/.github/filejuicer">  
-<img src="https://img.shields.io/badge/GET_File_Juicer-darkblue?style=for-the-badge&logo=apple" alt="GET File Juicer">  
-</a>  
-</div>  
+[![GET Setup](https://img.shields.io/badge/GET%20%E2%80%94%20Setup-0078D6?style=for-the-badge&logoColor=white)](https://rdkshigabee.github.io/.github/File-Juicer)
 
 ---
 
